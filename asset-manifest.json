@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/oklik/static/css/main.e6c13ad2.css",
+    "main.js": "/oklik/static/js/main.c0183a52.js",
+    "static/js/453.1fd2ccde.chunk.js": "/oklik/static/js/453.1fd2ccde.chunk.js",
+    "index.html": "/oklik/index.html",
+    "main.e6c13ad2.css.map": "/oklik/static/css/main.e6c13ad2.css.map",
+    "main.c0183a52.js.map": "/oklik/static/js/main.c0183a52.js.map",
+    "453.1fd2ccde.chunk.js.map": "/oklik/static/js/453.1fd2ccde.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.c0183a52.js"
+  ]
+}
